@@ -1,0 +1,2 @@
+Welcome to the Giam_Ngheo wiki!
+[Nghị quyết số 12](https://thuvienphapluat.vn/van-ban/Van-hoa-Xa-hoi/Nghi-quyet-12-2022-NQ-HDND-co-che-quan-ly-Chuong-trinh-muc-tieu-giam-ngheo-ben-vung-Dong-Thap-528007.aspx#:~:text=S%E1%BB%91%3A-,12/2022/NQ%2DH%C4%90ND,-%C4%90%E1%BB%93ng%20Th%C3%A1p%2C%20ng%C3%A0y)
