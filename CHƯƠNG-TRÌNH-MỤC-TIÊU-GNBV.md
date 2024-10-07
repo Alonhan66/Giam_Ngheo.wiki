@@ -1,4 +1,6 @@
 1- Công tác giảm nghèo
+2- Tổng hợp số liệu Giảm nghèo
+- [Biểu tổng hợp 7.1, 7.2, 7.3](https://onedrive.live.com/edit?id=620BAE6CBB9D37BB!2044&resid=620BAE6CBB9D37BB!2044&ithint=file%2cxlsx&authkey=!ACS_ZATwJvO8BTI&wdo=2&cid=620bae6cbb9d37bb)
 
 II- Điều tra rà soát hộ nghèo:
 1- Trình tự thực hiện:
